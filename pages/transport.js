@@ -47,7 +47,7 @@ export default function Transport() {
   return (
     <>
       <Head>
-        <title>Bulk Transport & Road Freight Services South Africa | Stonehouse Holdings</title>
+        <title>Bulk Transport & Road Freight South Africa | Stonehouse</title>
         <meta name="description" content="Professional bulk material and road freight transport across South Africa. Stonehouse Holdings delivers on time, every time. Register as a transporter and join our growing network." />
         <meta name="keywords" content="bulk transport South Africa, road freight South Africa, logistics company, freight transport, transporter registration South Africa" />
         <meta property="og:title" content="Bulk Transport & Freight Services South Africa | Stonehouse Holdings" />
@@ -68,7 +68,7 @@ export default function Transport() {
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(13,22,35,0.72)', zIndex: 1 }} />
         <div style={{ position: 'relative', zIndex: 2, textAlign: 'center', padding: '2rem', maxWidth: 860, marginTop: '-2rem' }}>
           <h1 style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)', fontWeight: 900, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: '1.2rem', background: 'linear-gradient(135deg, #FFD700 0%, #FFA500 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-            Transport
+            Bulk Transport &amp; Road Freight in South Africa
           </h1>
           <p style={{ fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', color: 'rgba(255,255,255,0.82)', maxWidth: 620, margin: '0 auto 2.5rem auto', lineHeight: 1.75 }}>
             Reliable, efficient transport and logistics solutions throughout South Africa and neighbouring regions

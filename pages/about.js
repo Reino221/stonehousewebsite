@@ -15,11 +15,11 @@ export default function About() {
   return (
     <>
       <Head>
-        <title>About Stonehouse Holdings | 10+ Years Transport Experience South Africa</title>
-        <meta name="description" content="Stonehouse Holdings has over 10 years of experience in bulk freight transport and logistics across South Africa. Learn about our commitment to safety, reliability and excellence." />
+        <title>About Stonehouse Holdings | Transport & Logistics Company</title>
+        <meta name="description" content="Founded in 2024, Stonehouse Holdings has a team with over 10 years of transport and logistics experience across South Africa. Safe, reliable bulk freight." />
         <meta name="keywords" content="about Stonehouse Holdings, transport company South Africa, bulk freight company, logistics South Africa, Reino Fourie" />
         <meta property="og:title" content="About Stonehouse Holdings | Transport & Logistics South Africa" />
-        <meta property="og:description" content="Over 10 years of experience in bulk transport and logistics across South Africa. Built on trust, driven by excellence." />
+        <meta property="og:description" content="Founded in 2024 by a team with over 10 years of transport experience in South Africa. Built on trust, driven by excellence." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.stonehousegroup.co.za/about" />
         <meta property="og:image" content="https://www.stonehousegroup.co.za/stonehouse%20logo.jpg" />

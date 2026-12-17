@@ -96,7 +96,21 @@ export const AuthKycProvider = ({ children }) => {
   );
 };
 
-export default function MyApp({ Component, pageProps }) {
+// Pages that still exist but should not appear in Google results
+const HIDDEN_FROM_SEARCH = [
+  '/refineries',
+  '/diesel-ulp',
+  '/stonehouse-estates',
+  '/agriculture',
+  '/minerals',
+  '/minerals_new',
+  '/login',
+  '/signup',
+  '/dashboard',
+  '/profile',
+];
+
+export default function MyApp({ Component, pageProps, router }) {
   const [theme, setTheme] = useState('light');
 
   // Persist theme in localStorage and apply to <html> for new pages
@@ -129,6 +143,7 @@ export default function MyApp({ Component, pageProps }) {
       <ThemeContext.Provider value={themeContextValue}>
         <Head>
           <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+          {HIDDEN_FROM_SEARCH.includes(router.pathname) && <meta name="robots" content="noindex" />}
         </Head>
         <div style={appContainerStyle(theme)}>
           <MenuBar />

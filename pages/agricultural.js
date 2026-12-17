@@ -15,7 +15,7 @@ export default function Agricultural() {
   return (
     <>
       <Head>
-        <title>Agricultural Supplies & Farming Solutions South Africa | Stonehouse Holdings</title>
+        <title>Agricultural Supplies South Africa | Stonehouse Holdings</title>
         <meta name="description" content="Stonehouse Holdings Agricultural division supplies fertilizers, farming inputs and comprehensive agricultural solutions across Southern Africa. Reliable supply for farmers and agribusiness." />
         <meta name="keywords" content="agricultural supplies South Africa, fertilizers South Africa, farming solutions Southern Africa, agribusiness South Africa, Stonehouse Holdings agriculture" />
         <meta property="og:title" content="Agricultural Supplies & Farming Solutions South Africa | Stonehouse Holdings" />
@@ -39,7 +39,7 @@ export default function Agricultural() {
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(13,22,35,0.72)', zIndex: 1 }} />
         <div style={{ position: 'relative', zIndex: 2, textAlign: 'center', padding: '2rem', maxWidth: 860, marginTop: '-2rem' }}>
           <h1 style={{ fontSize: 'clamp(2.4rem, 6vw, 4.5rem)', fontWeight: 900, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: '1.2rem', background: 'linear-gradient(135deg, #FFD700 0%, #FFA500 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-            Agricultural
+            Agricultural Supplies in South Africa
           </h1>
           <p style={{ fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', color: 'rgba(255,255,255,0.82)', maxWidth: 620, margin: '0 auto', lineHeight: 1.75 }}>
             Agricultural supplies, fertilizers, and comprehensive farming solutions across Southern Africa

@@ -35,20 +35,6 @@ export default function Home() {
         <meta property="og:image" content="https://www.stonehousegroup.co.za/stonehouse%20logo.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <link rel="canonical" href="https://www.stonehousegroup.co.za/" />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "name": "Stonehouse Holdings",
-          "url": "https://www.stonehousegroup.co.za",
-          "logo": "https://www.stonehousegroup.co.za/stonehouse%20logo.jpg",
-          "description": "Professional transport and logistics company providing bulk freight, minerals trading and agricultural solutions across South Africa.",
-          "telephone": "+27645598007",
-          "email": "info@stonehouseltd.co.za",
-          "foundingDate": "2024",
-          "address": { "@type": "PostalAddress", "addressCountry": "ZA" },
-          "areaServed": ["South Africa", "Southern Africa"],
-          "serviceType": ["Bulk Transport", "Freight Logistics", "Coal Trading", "Chrome Trading", "Agricultural Supplies"]
-        })}</script>
       </Head>
 
       {/* ── Hero ── */}

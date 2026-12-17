@@ -9,7 +9,10 @@ export default function Document() {
     "url": "https://www.stonehousegroup.co.za",
     "logo": "https://www.stonehousegroup.co.za/stonehouse-logo.jpg",
     "image": "https://www.stonehousegroup.co.za/stonehouse-logo.jpg",
-    "description": "Leading global trading company specializing in refineries, minerals, fuel distribution, and deceased estate administration.",
+    "description": "Professional transport and logistics company providing bulk freight, minerals trading and agricultural solutions across South Africa.",
+    "email": "info@stonehouseltd.co.za",
+    "foundingDate": "2024",
+    "areaServed": ["South Africa", "Southern Africa"],
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+27645598007",
@@ -30,11 +33,12 @@ export default function Document() {
       "name": "Reino Fourie"
     },
     "knowsAbout": [
-      "Global Trading",
-      "Petroleum Refineries", 
-      "Mineral Trading",
-      "Fuel Distribution",
-      "Deceased Estate Administration"
+      "Bulk Transport",
+      "Road Freight",
+      "Logistics",
+      "Coal Trading",
+      "Chrome Trading",
+      "Agricultural Supplies"
     ]
   };
 
@@ -44,8 +48,6 @@ export default function Document() {
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="description" content="Stonehouse Holdings - Leading global trading company specializing in refineries, minerals, fuel distribution, and deceased estate administration." />
-        <meta name="keywords" content="Stonehouse Holdings, global trading, refineries, minerals, fuel distribution, estate administration" />
         <link rel="icon" href="/stonehouse logo.jpg" />
         
         {/* Organization Structured Data for Google */}
