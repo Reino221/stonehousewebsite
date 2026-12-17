@@ -3,6 +3,9 @@ import { useRouter } from 'next/router';
 import { useState, useEffect, useRef, useContext } from 'react';
 import { ThemeContext, AuthKycContext } from '../pages/_app';
 
+// Below this width the full menu no longer fits beside the logo, so show the hamburger
+const COMPACT_MENU_WIDTH = 1200;
+
 const buttonStyle = (theme) => ({
   background: 'none',
   color: '#fff',
@@ -36,6 +39,7 @@ const MenuBar = () => {
   const [selected, setSelected] = useState('');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [isCompact, setIsCompact] = useState(false);
   const { theme } = useContext(ThemeContext);
   const { isSignedIn, userProfile } = useContext(AuthKycContext);
   const menuRef = useRef(null);
@@ -61,7 +65,10 @@ const MenuBar = () => {
   };
 
   useEffect(() => {
-    const checkIfMobile = () => setIsMobile(window.innerWidth <= 768);
+    const checkIfMobile = () => {
+      setIsMobile(window.innerWidth <= 768);
+      setIsCompact(window.innerWidth < COMPACT_MENU_WIDTH);
+    };
     checkIfMobile();
     window.addEventListener('resize', checkIfMobile);
     return () => window.removeEventListener('resize', checkIfMobile);
@@ -123,7 +130,8 @@ const MenuBar = () => {
             alignItems: 'center',
             fontSize: isMobile ? '1.2rem' : '1.5rem',
             cursor: 'pointer',
-            flex: 1,
+            flex: '1 0 0',
+            minWidth: 'max-content',
           }}
           onClick={() => {
             setSelected('logo');
@@ -160,8 +168,8 @@ const MenuBar = () => {
         </Link>
 
         {/* Desktop Menu */}
-        {!isMobile && (
-          <div style={{ display: 'flex', alignItems: 'center', position: 'absolute', left: '50%', transform: 'translateX(-50%)' }}>
+        {!isCompact && (
+          <div style={{ display: 'flex', alignItems: 'center', flex: 'none', whiteSpace: 'nowrap' }}>
             {menuItems.map((item) => (
               <Link
                 key={item.key}
@@ -187,8 +195,11 @@ const MenuBar = () => {
           </div>
         )}
 
+        {/* Balances the logo so the menu stays centred when there is room */}
+        {!isCompact && <div style={{ flex: '1 1 0' }} />}
+
         {/* Mobile Hamburger */}
-        {isMobile && (
+        {isCompact && (
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             style={{ background: 'none', border: 'none', color: '#fff', fontSize: '1.5rem', cursor: 'pointer', padding: '0.5rem', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transition: 'all 0.3s ease' }}
@@ -202,7 +213,7 @@ const MenuBar = () => {
         )}
 
         {/* Mobile Dropdown */}
-        {isMobile && (
+        {isCompact && (
           <div style={{
             position: 'absolute', top: '100%', left: 0, right: 0,
             background: '#1D2A35', boxShadow: '0 8px 32px rgba(0,0,0,0.2)',
